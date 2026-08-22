@@ -50,23 +50,29 @@ header{
 }
 
 /*Estilizando o button de "Contato"*/
-.btn-contato{
+.btn-indexOption{
+    width: 60px;
+    height: 60px;
+    background-image:url(img/indexOption.png);
+    background-repeat: no-repeat;
+    background-position: center;
     padding: 10px 20px;
     background-color: #6090d7;
     border: none;
-    border-radius: 60px;
+    border-radius: 50px;
     cursor: pointer;
+
 }
 
 
-.btn-contato:hover{
+.btn-indexOption:hover{
     background-color: #3b5882;
 }
  
 /*Function para manter uma "Padronizacao" no size dos elementos
 dependendo do tamanho da janela do site*/
 @media (max-width: 800px){
-    li, a, .btn-contato{
+    li, a, .btn-indexOption{
         font-size: 12px;
     }
     .logotipo{
