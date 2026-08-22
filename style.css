@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+/*Estilizando minha nav bar*/
+body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: #2d2f34;
+    font-family: "Poppins"}
+
+/*Padronizando size e estilo dos componentes (Link's e button) */
+li, a, button{
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+
+}
+/*Estilizando display flex com um ambiente limpo e organizado dos elementos*/
+header{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 15px;
+    background-color: #242629;;
+}
+
+/*Estilizando Prototipo de logotipo*/
+.logotipo{
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: default;
+}
+
+/*Tirando a bolinha antes dos elementos "Li"*/
+.nav-links{
+    list-style: none;
+}
+
+/*Estilizando meus "Li" lado a lado*/
+.nav-links li{
+    display: inline-block;
+    padding: 0px 20px;
+
+}
+
+/*Links em azul quando sobrepoe o cursor*/
+.nav-links li a:hover{
+    color: #6090d7;
+}
+
+/*Estilizando o button de "Contato"*/
+.btn-contato{
+    padding: 10px 20px;
+    background-color: #6090d7;
+    border: none;
+    border-radius: 60px;
+    cursor: pointer;
+}
+
+
+.btn-contato:hover{
+    background-color: #3b5882;
+}
+ 
+/*Function para manter uma "Padronizacao" no size dos elementos
+dependendo do tamanho da janela do site*/
+@media (max-width: 800px){
+    li, a, .btn-contato{
+        font-size: 12px;
+    }
+    .logotipo{
+        font-size: 22px;
+    }
+}
+
+
+
