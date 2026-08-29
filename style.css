@@ -18,16 +18,22 @@ li, a, button{
 /*Estilizando display flex com um ambiente limpo e organizado dos elementos*/
 header{
     display: flex;
-    justify-content:space-between;
+    justify-content:space-evenly;
     align-items: center;
     padding: 20px 15px;
-    background-color: #242629;;
+    background-color: #242629;
 }
 
 /*Estilizando Prototipo de logotipo*/
 .logotipo{
     color: #fff;
     font-size: 35px;
+    font-weight: bold;
+    cursor: default;
+    
+}
+.logotipo:hover{
+    color: #6090d7;
     font-weight: bold;
     cursor: default;
 }
@@ -49,6 +55,7 @@ header{
     color: #6090d7;
 }
 
+
 /*Estilizando o button de "Contato"*/
 .btn-indexOption{
     width: 60px;
@@ -57,16 +64,15 @@ header{
     background-repeat: no-repeat;
     background-position: center;
     padding: 10px 20px;
-    background-color: #6090d7;
+    background-color: #3b5882;
     border: none;
     border-radius: 50px;
     cursor: pointer;
 
 }
 
-
 .btn-indexOption:hover{
-    background-color: #3b5882;
+    background-color: #6090d7;
 }
  
 /*Function para manter uma "Padronizacao" no size dos elementos
@@ -78,4 +84,102 @@ dependendo do tamanho da janela do site*/
     .logotipo{
         font-size: 22px;
     }
+}
+
+/*Estilizacao do Carrossel de opcitons na Pagina "index.html"*/
+.class-carrossel-options{
+    display: flex;
+    align-items:center;
+    justify-content: space-evenly;
+    padding: 65px 35px ;
+}
+
+/*Estilizacao so card da Option Estoque*/
+.option-estoque{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 610px;
+    background-color: #3b5882;
+    border-radius: 11px;
+    box-shadow: 3px 2px 29px 10px rgba(0,0,0,0.2);
+    transition: transform 1.8s ease, background-color 0.8 ease;    
+}
+.option-estoque img{
+    width: 50%; 
+    height: auto;
+}
+
+.option-estoque:hover{
+    background-color: #6090d7;
+    transform: scale(1.10);
+    transition: 1s;
+    cursor: pointer;
+
+}
+
+/*Estilizacao so card da Option Venda*/
+.option-venda{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 610px;
+    background-color: #3b5882;
+    border-radius: 11px;
+    box-shadow: 3px 2px 29px 10px rgba(0,0,0,0.2);
+    transition: transform 1.8s ease, background-color 0.8 ease;
+}
+.option-venda img{
+    padding-right: 25px;
+    width:50%;
+    height: auto;
+}
+.option-venda:hover{
+    background-color: #6090d7;
+    transform: scale(1.10);
+    transition: 1s;
+    cursor: pointer;
+
+}
+
+/*Estilizacao so card da Option Pedido*/
+.option-pedido{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;
+    height: 610px;
+    background-color:#3b5882;
+    border-radius: 11px;
+    box-shadow: 3px 2px 29px 10px rgba(0,0,0,0.2);
+    transition: transform 1.8s ease, background-color 0.8 ease;
+}
+.option-pedido img{
+    padding-left: 29px;
+    width: 50%;
+    height: auto;
+}
+.option-pedido:hover{
+    background-color: #6090d7;
+    transform: scale(1.10);
+    transition: 1s;
+    cursor: pointer;
+}
+
+/*Configuracao adicional para eslizacao do Footer*/
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-main{
+  background-color: #242629;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 14px;
+  margin-top: auto;
 }
